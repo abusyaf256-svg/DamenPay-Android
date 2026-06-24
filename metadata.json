@@ -1,0 +1,6 @@
+{
+  "name": "الوسيط اليمني",
+  "description": "التطبيق الرسمي للوسيط اليمني - عقارات، خدمات، وسيارات وبطاقات تسوق في اليمن.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
